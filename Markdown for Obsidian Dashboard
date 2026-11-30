@@ -1,0 +1,37 @@
+---
+cssclasses:
+  - bento-dashboard
+---
+
+> [!bento-grid]
+>
+> > [!bento|span-12 violet] Command Center
+> > **Welcome back.** Quick-launch core areas: [[Daily Notes]] · [[Inbox]] · [[Projects MOC]] · [[Archive]]
+>
+> > [!bento|span-4 coral] Quick Links & Capture
+> > - [[Inbox|Scratchpad & Quick Capture]]
+> > - [[Reading List]]
+> > - [[System & Server Docs]]
+> > - [[Career & Portfolio]]
+> > - [[Creative Writing]]
+>
+> > [!bento|span-4 amber] Active Projects
+> > - **Portfolio & Consulting Site** — [[Portfolio Roadmap]]
+> > - **Automation & Agent Stack** — [[Agent Architecture]]
+> > - **Coursework & Study Plan** — [[Study Tracker]]
+> > - **Home Lab & Hardware** — [[Hardware Notes]]
+>
+> > [!bento|span-4 emerald] Open Tasks (Native Search)
+> > ```query
+> > task-todo:""
+> > ```
+>
+> > [!bento|span-6 cyan] Tagged `#active` Notes
+> > ```query
+> > tag:#active
+> > ```
+>
+> > [!bento|span-6 violet] Recently Flagged (`#review`)
+> > ```query
+> > tag:#review
+> > ```
